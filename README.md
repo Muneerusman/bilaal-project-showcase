@@ -1,3 +1,4 @@
+![Bilaal International Academy Project Banner](bilaal-showcase-banner.png)
 # Bilaal International Academy
 ### Website & Results Management System
 
